@@ -2,7 +2,7 @@
   "name": "vscode-phpcs-phpcbf",
   "displayName": "PHPCS & PHPCBF",
   "description": "PHP Code Sniffer & Beautifier for Visual Studio Code",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "icon": "php_logo.png",
   "publisher": "ultrafastwork",
   "homepage": "https://github.com/ultrafastwork/vscode-phpcs-phpcbf",
