@@ -1,6 +1,6 @@
 {
   "name": "vscode-phpcs-phpcbf",
-  "displayName": "PHP Code Sniffer & Beautifier",
+  "displayName": "PHPCS & PHPCBF",
   "description": "PHP Code Sniffer & Beautifier for Visual Studio Code",
   "version": "0.1.0",
   "icon": "php_logo.png",

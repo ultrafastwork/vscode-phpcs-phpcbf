@@ -1,4 +1,4 @@
-# PHP Code Sniffer & Beautifier for VS Code
+# PHPCS & PHPCBF for VS Code
 
 ![Current Version](https://img.shields.io/open-vsx/v/ultrafastwork/vscode-phpcs-phpcbf?label=version)
 ![Open VSX Registry Installs](https://img.shields.io/open-vsx/dt/ultrafastwork/vscode-phpcs-phpcbf?label=VSX%20Installs)
@@ -510,7 +510,7 @@ This is useful for excluding third-party libraries, dependencies, and intellisen
 
 [ *Scope:* All | Optional | *Type:* boolean | Default: false ]
 
-Write debug information to the `PHP Code Sniffer & Beautifier` output channel and enable the display of extra notices.
+Write debug information to the `PHPCS & PHPCBF` output channel and enable the display of extra notices.
 
 ### The phpcs report contains invalid json
 
