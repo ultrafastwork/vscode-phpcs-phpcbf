@@ -1,7 +1,7 @@
 # vscode-phpcbf
 
-![Current Version](https://img.shields.io/visual-studio-marketplace/v/ultrafastwork.vscode-phpcs-phpcbf)
-![Installs](https://img.shields.io/visual-studio-marketplace/i/ultrafastwork.vscode-phpcs-phpcbf)
+![Current Version](https://img.shields.io/open-vsx/v/ultrafastwork/vscode-phpcs-phpcbf?label=version)
+![Open VSX Registry Installs](https://img.shields.io/open-vsx/dt/ultrafastwork/vscode-phpcs-phpcbf?label=VSX%20Installs)
 ![GitHub issues](https://img.shields.io/github/issues-raw/ultrafastwork/vscode-phpcs-phpcbf)
 
 Integrates [phpcs & phpcbf](https://github.com/squizlabs/PHP_CodeSniffer.git) into [Visual Studio Code (VS Code)](https://code.visualstudio.com/).
@@ -13,7 +13,7 @@ This extension is designed to use an auto config search functionality. When it f
 - Install [pnpm](https://pnpm.io/installation) (the version pinned in `packageManager` in `package.json`, e.g. via `corepack enable`). npm and yarn are not supported.
 - Install the VS Code [Biome extension](https://marketplace.visualstudio.com/items?itemName=biomejs.biome) (for linting and formatting code)
 - Install the VS Code [markdownlint extension](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) (for linting Markdown files)
-- Clone this repository and checkout `develop` branch
+- Clone this repository and checkout the `main` branch
 - Open the cloned repository folder using VS Code
 - Install the dependencies using `pnpm install`
 
@@ -38,4 +38,11 @@ To install a development version of this extension for testing you will need to 
 
 ## Publishing Releases
 
-Using the Release system on Github, draft a new release with the desired version tag. The github workflow should handle updating the package.json version and the changelog. It will then publish the release to both VS Marketplace and the Open VSX Registry. These both require a PAT to be set in the security section on github.com and will occasionally need to be updated or rotated if the publishing workflow fails.
+Using the Release system on Github, draft a new release with the desired version tag. The github workflow should handle updating the package.json version and the changelog. It will then publish the release to both VS Marketplace and the Open VSX Registry. Pre-releases are not published.
+
+Both registries are published from the `production` GitHub environment:
+
+- **VS Marketplace** uses [Trusted Publishing](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#publish-with-github-actions-and-trusted-publishing), so no token is stored. The publisher needs a policy for owner `ultrafastwork`, repository `vscode-phpcs-phpcbf`, workflow `publish.yml` and environment `production`.
+- **Open VSX Registry** uses an access token stored as the `OPEN_VSX_TOKEN` environment secret. Replace the secret if the token is revoked or rotated.
+
+If Open VSX succeeds but the VS Marketplace fails, run the `Deploy Extension` workflow manually with `skip_open_vsx` enabled.
