@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.0] - 2026-12-03
+
+**Full Changelog**: https://github.com/ultrafastwork/vscode-phpcs-phpcbf/commits/v0.1.0
+
+
 ## [0.0.31] - 2026-10-26
 
 ### What's Changed
